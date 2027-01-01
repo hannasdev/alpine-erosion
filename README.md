@@ -1,5 +1,11 @@
 # Alpine Erosion
 
+> **Archived. Development continues in [Alpine Landscape](https://github.com/hannasdev/alpine-landscape).**
+>
+> [Download Alpine Landscape](https://github.com/hannasdev/alpine-landscape/releases/latest) for all 15 erosion layers and the optional mountain generator. To use your own terrain, select the grid in Object Mode and choose **3D Viewport → Sidebar → Alpine → Erode selected grid**. You can skip installing Alpine Erosion separately.
+>
+> The [standalone releases](https://github.com/hannasdev/alpine-erosion/releases) remain available. The instructions below cover the final standalone version.
+
 Shape distant mountain ranges in Blender with 15 adjustable terrain layers. Trace runoff from small tributaries into broad valley outlets, expose resistant rock beds and refine the summit silhouette. The extension works on an existing terrain grid and stores its changes in relative shape keys.
 
 ## Install
